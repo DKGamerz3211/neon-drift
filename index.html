@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="NEON//DRIFT — dodge barriers, collect energy, and beat your best score.">
+  <title>NEON//DRIFT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Neon Drift home"><span class="brand-mark">N</span> NEON<span class="accent">//DRIFT</span></a>
+      <div class="top-tag">ARCADE PROTOCOL <span class="live-dot"></span></div>
+    </header>
+    <section class="game-layout">
+      <aside class="intro">
+        <p class="eyebrow">ENDLESS RUNNER · SECTOR 07</p>
+        <h1>DON'T<br><span>GET HIT.</span></h1>
+        <p class="sub">Thread the gaps. Collect the energy. See how long you can survive.</p>
+        <div class="best-box"><span>PERSONAL BEST</span><strong id="best">000000</strong></div>
+      </aside>
+      <section class="game-card" aria-label="Game">
+        <div class="hud">
+          <div><small>SCORE</small><strong id="score">000000</strong></div>
+          <div class="hud-center"><span class="status-dot"></span><span id="state">READY</span></div>
+          <div class="hud-right"><small>SHIELDS</small><strong id="shields">◆ ◆ ◆</strong></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="game" width="800" height="520" aria-label="Neon Drift game area"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="overlay-kicker">SYSTEM READY</div>
+            <h2 id="overlay-title">ENTER THE<br>GRID</h2>
+            <p id="overlay-copy">Dodge the pink barriers. Grab cyan energy orbs.</p>
+            <button id="start" type="button">START RUN <span>↗</span></button>
+            <div class="key-hint">MOVE <kbd>←</kbd> <kbd>→</kbd> OR <kbd>A</kbd> <kbd>D</kbd> · SPACE TO PAUSE</div>
+          </div>
+        </div>
+        <div class="game-footer"><span>◈ SURVIVE THE GRID</span><span>SPACE TO PAUSE</span><span>v1.1.0</span></div>
+      </section>
+    </section>
+    <footer class="footer"><span>NEON//DRIFT</span><span>BUILT FOR THE OPEN WEB</span></footer>
+  </main>
+</body>
+</html>
